@@ -1,0 +1,46 @@
+<html>
+
+<head>
+  <title>Calculadora</title>
+  <link type="text/css" rel="stylesheet" href="css/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=roboto:wght@100&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <div id="appBg">
+    <video controls>
+     <source src="video.mp4" type="video/mp4">
+    </video>
+    <form name="calculator">
+      <input type="textfield" name="ans" value="" autocomplete="off" readonly />
+
+      <div id="botones">
+        <input type="button" value="" onclick="document.calculator.ans.value+='7'" class="siete" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='8'" class="ocho" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='9'" class="nueve" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='+'" class="suma" />
+        <br />
+        <input type="button" value="" onclick="document.calculator.ans.value+='4'" class="cuatro" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='5'" class="cinco" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='6'" class="seis" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='-'" class="resta" />
+        <br />
+        <input type="button" value="" onclick="document.calculator.ans.value+='1'" class="uno" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='2'" class="dos" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='3'" class="tres" />
+        <input type="button" value="" onclick="document.calculator.ans.value+='*'" class="multiplica" />
+        <br />
+        <input type="button" value="" onclick="document.calculator.ans.value+='0'" class="cero" />
+        <input type="reset" value="" onclick="document.calculator.ans.value+='C'" class="borrar" />
+        <input type="button" value="" class="igual"
+          onclick="document.calculator.ans.value=eval(document.calculator.ans.value) " />
+        <input type="button" value="" onclick="document.calculator.ans.value+='/'" class="division" />
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>

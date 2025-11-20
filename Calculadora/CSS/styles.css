@@ -1,0 +1,142 @@
+body {
+  height: 100%;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+}
+
+/* Esquema completo */
+#appBg {
+ 
+  height: 48rem;
+  width: 25rem;
+  border: 5px solid rgb(22, 141, 22);
+  border-radius: 5px;
+}
+
+/*Cuadro números */
+#appBg form {
+  max-height: 120rem;
+  max-width: 110rem;
+  border: 5px;
+  background-image: url(/images/suelo2.png)
+}
+/* muestra resultados */
+#appBg input[type="textfield"] {
+  height: 20%;
+  width: 100%;
+  cursor: default;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: bold;
+  color: rgb(143, 61, 26);
+  padding: 15px;
+  text-align: right;
+  font-size: 50px;
+  border: 5px;
+  outline: none;
+}
+
+video {
+  width: 100%;
+ 
+}
+
+/* teclas C y = */
+#appBg input[type="button"],
+input[type="reset"] {
+  cursor:pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: bold;
+  font-size: 28px;
+  width: 5rem;
+  height:5rem ;
+  margin: 8.5px;
+  border: 3px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 5px;
+  color: rgb(18, 73, 19);
+  justify-content: center;
+}
+
+
+
+#appBg .siete {
+  background-image: url(/images/siete.png);
+  background-size: cover;
+}
+
+#appBg .ocho {
+  background-image: url(/images/ocho.jpg);
+  background-size: cover;
+}
+
+#appBg .nueve {
+  background-image: url(/images/nueve.jpg);
+  background-size: cover;
+}
+
+#appBg .suma {
+  background-image: url(/images/suma.jpeg);
+  background-size: cover;
+}
+
+#appBg .cuatro {
+  background-image: url(/images/cuatro.png);
+  background-size: cover;
+}
+
+#appBg .cinco {
+  background-image: url(/images/cinco.jpg);
+  background-size: cover;
+}
+
+#appBg .seis {
+  background-image: url(/images/seis.png);
+  background-size: cover;
+}
+
+#appBg .resta {
+  background-image: url(/images/resta1.jpg);
+  background-size: cover;
+}
+
+#appBg .uno {
+  background-image: url(/images/uno.png);
+  background-size: cover;
+}
+
+#appBg .dos {
+  background-image: url(/images/dos.jpg);
+  background-size: cover;
+}
+
+#appBg .tres {
+  background-image: url(/images/tres.jpg);
+  background-size: cover;
+}
+
+#appBg .multiplica {
+  background-image: url(/images/multiplicacion.jpg);
+  background-size: cover;
+}
+
+#appBg .cero {
+  background-image: url(/images/cero.png);
+  background-size: cover;
+}
+
+#appBg .borrar {
+  background-image: url(/images/borrar.jpg);
+  background-size: cover;
+}
+
+#appBg .igual {
+  background-image: url(/images/igual.png);
+  background-size: cover;
+}
+#appBg .division {
+  background-image: url(/images/division.jpg);
+  background-size: cover;
+}
+
+
